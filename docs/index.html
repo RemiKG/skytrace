@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3e9">
+  <meta name="description" content="Compare a six-hour airport temperature forecast with NOAA, then reveal the thermometer. Explore archived cases and forecasts locked before the weather happens.">
+  <title>Skytrace — Airport forecast explorer</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <a href="./" class="brand" aria-label="Skytrace home"><img width="30" height="30" src="assets/mark.svg" alt=""> SKYTRACE</a>
+    <div class="mast-right"><a id="research-link" hidden>Research &amp; code ↗</a><div class="units" role="group" aria-label="Temperature units"><button id="celsius" aria-pressed="true">°C</button><button id="fahrenheit" aria-pressed="false">°F</button></div></div>
+  </header>
+  <main>
+    <div class="headline"><div><h1>Will my airport’s forecast miss?</h1><p>Compare the six-hour temperature calls, then reveal the airport thermometer.</p></div></div>
+    <div class="toolbar">
+      <div class="segmented" role="group" aria-label="Forecast source">
+        <button id="mode-live" aria-pressed="false"><span class="marker live"></span>Live locks</button>
+        <button id="mode-replay" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 8a6 6 0 1 1 0 5M4 4v4h4"/></svg>Archive replay</button>
+      </div>
+      <label class="airport-select">Airport <select id="airport"><option value="">Loading records…</option></select></label>
+    </div>
+    <div class="workspace">
+      <section class="map-panel" aria-label="Airport network map">
+        <div class="map-top"><h2>Station map</h2><span class="map-tools"><span class="map-count" id="map-count"></span><button id="extent" aria-label="Change map extent" hidden>US map</button></span></div>
+        <div class="map-space">
+          <svg id="map" viewBox="0 0 1080 680" aria-label="Map of airports with forecast records">
+            <image href="assets/us.svg" width="1080" height="680"/>
+            <g id="pins"></g>
+          </svg>
+        </div>
+        <div class="map-foot"><div><i class="map-key"></i> Selected <i class="map-key other"></i> Available</div><span>CONUS · ALBERS</span></div>
+      </section>
+      <section class="receipt" aria-labelledby="station-name">
+        <div class="receipt-header"><span id="case-state">Loading forecasts</span><span id="station-id">—</span></div>
+        <h2 id="station-name">Airport forecast</h2>
+        <p class="valid" id="valid">All times UTC</p>
+        <div id="forecast-body" hidden>
+          <div id="table"></div>
+          <details class="methods"><summary>What do the two models use?</summary><p>The observation model reads this airport and four nearby stations. The correction estimates how far NOAA’s National Blend will miss using the station network, the published guidance and available forecast discussions.</p></details>
+          <p id="range-note" class="note" hidden></p>
+          <div class="reveal-row">
+            <button id="reveal"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 14.5V5a2.5 2.5 0 0 1 5 0v9.5a5 5 0 1 1-5 0ZM12.5 9v8"/></svg><span>Reveal thermometer</span><b>↗</b></button>
+            <div id="outcome" role="status" hidden></div>
+          </div>
+        </div>
+        <p class="empty" id="no-case" hidden></p>
+      </section>
+    </div>
+    <section id="timeline" class="timeline" hidden aria-labelledby="timeline-label">
+      <div class="timeline-label"><h2 id="timeline-label">Replay timeline</h2><span id="case-index"></span><button id="front" hidden>Next front mention →</button></div>
+      <div class="scrub"><button id="prev" aria-label="Previous forecast">←</button><input type="range" id="cycle" aria-label="Forecast issue time" min="0" max="0" value="0"><button id="next" aria-label="Next forecast">→</button></div>
+      <div class="timeline-date"><span>Issued</span><strong id="issued"></strong></div>
+    </section>
+    <div class="context-grid" id="details" hidden>
+      <section id="signal-card"><h2>Before the forecast</h2><p class="sub" id="signal-caption"></p><div id="risk"></div><div id="conditions"></div></section>
+      <section id="discussion-card"><h2>From the forecast desk</h2><div id="afd"></div></section>
+    </div>
+    <section id="scoreboard" class="scoreboard" hidden aria-labelledby="score-title">
+      <div class="score-title"><h2 id="score-title">Across this archive</h2><button id="download">Download cases ↓</button></div>
+      <p id="score-coverage"></p><div class="scores" id="scores"></div>
+    </section>
+    <noscript><p>Enable JavaScript to explore the station map and reveal observations.</p></noscript>
+  </main>
+  <footer><span class="footer-brand">SKYTRACE</span><span id="updated">Loading forecast feed…</span><a href="https://www.naturalearthdata.com/about/terms-of-use/" rel="noopener">Map · Natural Earth ↗</a></footer>
+</body>
+</html>

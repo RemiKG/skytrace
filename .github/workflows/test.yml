@@ -1,0 +1,19 @@
+name: Test inference container
+on:
+  push:
+    branches: [main]
+    paths: ['*.py','Dockerfile','requirements-api.txt','artifacts/**','tests/**','.github/workflows/test.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t skytrace .
+      - run: docker run --rm -v "$PWD/tests:/app/tests:ro" skytrace sh -c 'python -m pip install --user httpx && python -m unittest discover -s tests -p test_http.py && python -m unittest discover -s tests -p test_discussion.py'
+      - run: |
+          docker run -d --name skytrace -p 8080:8080 skytrace
+          curl --retry 30 --retry-connrefused --retry-delay 2 --fail http://localhost:8080/health

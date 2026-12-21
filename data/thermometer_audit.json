@@ -1,0 +1,9 @@
+{
+  "checked_temperatures": 6912,
+  "verified": 6584,
+  "missing": 328,
+  "files_by_http_status": {
+    "200": 574,
+    "404": 2
+  }
+}

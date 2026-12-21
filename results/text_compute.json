@@ -1,0 +1,14 @@
+{
+  "sample_product": "202112312242-KSEW-FXUS66-AFDSEW",
+  "sample_sha256": "d595fefbbeddfce56f299cbc4eca8b8e142358b8f06a8151217237cb54b9e2b9",
+  "passages": 2,
+  "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+  "onnx_threads": 2,
+  "cache_load_first_call_ms": 21765.854600002058,
+  "median_ms": 29.2413,
+  "p95_ms": 54.09392,
+  "samples": 60,
+  "onnx_bytes": 90387606,
+  "tokenizer_bytes": 711661,
+  "scope": "from discussion strings to embeddings, warmed CPU; files already available; excludes weather model, downloads and network assembly"
+}

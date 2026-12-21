@@ -1,0 +1,6 @@
+# Preserve bytes of source files named by the training and protocol manifests.
+* -text
+*.png binary
+*.npz binary
+*.gz binary
+*.woff2 binary

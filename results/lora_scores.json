@@ -1,0 +1,97 @@
+{
+  "coverage": {
+    "train": {
+      "scheduled": 44160,
+      "in_date_window": 11040,
+      "with_nbm_and_truth": 9599,
+      "eligible": 9569,
+      "used": 2048
+    },
+    "dev": {
+      "scheduled": 22080,
+      "in_date_window": 5520,
+      "with_nbm_and_truth": 5163,
+      "eligible": 5153,
+      "used": 2048
+    },
+    "test": {
+      "scheduled": 2304,
+      "in_date_window": 2304,
+      "with_nbm_and_truth": 2189,
+      "eligible": 2181,
+      "used": 2181
+    }
+  },
+  "training_event_rate": 0.14404296875,
+  "test_event_rate": 0.12746446584135718,
+  "mae_c": {
+    "nbm": 0.9821692256411518,
+    "frozen": 0.9741925120324662,
+    "lora": 0.9738980425664355
+  },
+  "brier": {
+    "nbm_climatology": 0.11149212254782655,
+    "frozen": 0.1128836800815032,
+    "lora": 0.11288386675842543
+  },
+  "lora_minus_frozen_mae_ci95": [
+    -0.002021234003636816,
+    0.0014066090862205726
+  ],
+  "lora_minus_frozen_brier_ci95": [
+    9.337762484384874e-08,
+    2.714623800687383e-07
+  ],
+  "settings": {
+    "seed": 70231,
+    "batch": 24,
+    "epochs": 4,
+    "rank": 4,
+    "alpha": 8
+  },
+  "calibration": {
+    "frozen": {
+      "slope": 0.0,
+      "intercept": -1.5978231375968939,
+      "train_eval_seconds": 8.805466099991463,
+      "trainable_parameters": 770
+    },
+    "lora": {
+      "slope": 0.0,
+      "intercept": -1.5978068020467229,
+      "train_eval_seconds": 10.680565100017702,
+      "trainable_parameters": 6914
+    }
+  },
+  "reliability": {
+    "frozen": [
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "n": 2181,
+        "mean_probability": 0.16828608134550532,
+        "event_rate": 0.12746446584135718
+      }
+    ],
+    "lora": [
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "n": 2181,
+        "mean_probability": 0.16828836777748718,
+        "event_rate": 0.12746446584135718
+      }
+    ]
+  },
+  "runtime": "Windows-11-10.0.26300-SP0",
+  "device": "NVIDIA GeForce RTX 2080 with Max-Q Design",
+  "elapsed_seconds": 43.003775499993935,
+  "lora_minus_nbm_mae_ci95": [
+    -0.01575972711807305,
+    -0.0012109013507616683
+  ],
+  "frozen_minus_nbm_mae_ci95": [
+    -0.015995898858007628,
+    3.674743457612657e-05
+  ]
+}

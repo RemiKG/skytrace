@@ -1,0 +1,381 @@
+{
+  "station": "KORD",
+  "issue": "2025-01-01T00:00:00+00:00",
+  "reports": [
+    {
+      "station": "KMDW",
+      "observed_at": "2024-12-31T15:49:00+00:00",
+      "received_at": "2024-12-31T15:53:00+00:00",
+      "raw": "KMDW 311549Z 02014G23KT 7SM -RA BKN014 OVC020 04/02 A2964 RMK AO2 PK WND 03027/1500 P0008"
+    },
+    {
+      "station": "KMDW",
+      "observed_at": "2024-12-31T15:53:00+00:00",
+      "received_at": "2024-12-31T15:58:00+00:00",
+      "raw": "KMDW 311553Z 02014G23KT 7SM -RA BKN014 OVC020 04/02 A2964 RMK AO2 PK WND 03027/1500 SLP045 P0008 T00440017"
+    },
+    {
+      "station": "KMDW",
+      "observed_at": "2024-12-31T16:53:00+00:00",
+      "received_at": "2024-12-31T16:57:00+00:00",
+      "raw": "KMDW 311653Z 02013KT 8SM -RA BKN011 OVC014 04/02 A2965 RMK AO2 SLP048 P0004 T00440022"
+    },
+    {
+      "station": "KMDW",
+      "observed_at": "2024-12-31T17:53:00+00:00",
+      "received_at": "2024-12-31T17:58:00+00:00",
+      "raw": "KMDW 311753Z 01013G24KT 8SM -RA OVC012 05/02 A2966 RMK AO2 SLP050 P0004 60039 T00500022 10056 20039 53006"
+    },
+    {
+      "station": "KMDW",
+      "observed_at": "2024-12-31T18:53:00+00:00",
+      "received_at": "2024-12-31T18:58:00+00:00",
+      "raw": "KMDW 311853Z 35016G22KT 10SM -RA BKN010 OVC015 04/02 A2967 RMK AO2 SLP055 P0000 T00440022"
+    },
+    {
+      "station": "KMDW",
+      "observed_at": "2024-12-31T19:53:00+00:00",
+      "received_at": "2024-12-31T19:58:00+00:00",
+      "raw": "KMDW 311953Z 35017G24KT 10SM -RA BKN012 OVC020 04/01 A2971 RMK AO2 SLP067 P0000 T00390011"
+    },
+    {
+      "station": "KMDW",
+      "observed_at": "2024-12-31T20:53:00+00:00",
+      "received_at": "2024-12-31T20:57:00+00:00",
+      "raw": "KMDW 312053Z 35013G20KT 10SM -RA BKN010 OVC014 04/01 A2975 RMK AO2 SLP081 P0000 60000 T00390011 53029"
+    },
+    {
+      "station": "KMDW",
+      "observed_at": "2024-12-31T21:53:00+00:00",
+      "received_at": "2024-12-31T21:58:00+00:00",
+      "raw": "KMDW 312153Z 34014G22KT 10SM -RA BKN012 OVC023 03/01 A2979 RMK AO2 SLP096 P0001 T00330011"
+    },
+    {
+      "station": "KMDW",
+      "observed_at": "2024-12-31T22:53:00+00:00",
+      "received_at": "2024-12-31T22:59:00+00:00",
+      "raw": "KMDW 312253Z 33015KT 10SM -RA OVC013 03/01 A2984 RMK AO2 SLP111 P0001 T00280006"
+    },
+    {
+      "station": "KMDW",
+      "observed_at": "2024-12-31T23:53:00+00:00",
+      "received_at": "2025-01-01T00:00:00+00:00",
+      "raw": "KMDW 312353Z 32014KT 10SM BKN013 OVC017 03/M01 A2987 RMK AO2 RAE21 SLP123 P0000 60002 T00281006 10050 20028 51041"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T15:52:00+00:00",
+      "received_at": "2024-12-31T15:57:00+00:00",
+      "raw": "KMKE 311552Z 03017G27KT 10SM OVC011 07/01 A2972 RMK AO2 PK WND 02028/1458 RAB15E36 SLP068 P0000 T00670006"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T16:45:00+00:00",
+      "received_at": "2024-12-31T16:49:00+00:00",
+      "raw": "KMKE 311645Z 03015G23KT 10SM -RA OVC017 06/01 A2972 RMK AO2 PK WND 02026/1626 RAB1556 P0000 T00610006"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T16:52:00+00:00",
+      "received_at": "2024-12-31T16:57:00+00:00",
+      "raw": "KMKE 311652Z 03014G23KT 10SM -RA BKN015 OVC025 06/01 A2972 RMK AO2 PK WND 02026/1626 RAB1556 SLP068 P0000 T00610006"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T17:18:00+00:00",
+      "received_at": "2024-12-31T17:23:00+00:00",
+      "raw": "KMKE 311718Z 36012G21KT 9SM -RASN BKN013 OVC018 06/01 A2971 RMK AO2 SNB14 P0001 T00560006"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T17:52:00+00:00",
+      "received_at": "2024-12-31T17:58:00+00:00",
+      "raw": "KMKE 311752Z 36010KT 5SM -RASN BKN008 OVC013 06/01 A2971 RMK AO2 SNB14 SLP067 P0002 60002 T00560006 10072 20050 50009"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T18:39:00+00:00",
+      "received_at": "2024-12-31T18:44:00+00:00",
+      "raw": "KMKE 311839Z 36010KT 10SM -RA SCT008 OVC013 06/01 A2972 RMK AO2 SNE35 P0001 T00560006"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T18:52:00+00:00",
+      "received_at": "2024-12-31T18:57:00+00:00",
+      "raw": "KMKE 311852Z 35011KT 10SM BKN011 OVC019 03/01 A2972 RMK AO2 RAE51SNE35 SLP069 P0001 T00330006"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T19:52:00+00:00",
+      "received_at": "2024-12-31T19:57:00+00:00",
+      "raw": "KMKE 311952Z 35010KT 10SM OVC017 03/M01 A2974 RMK AO2 SLP076 T00331006 $"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T20:52:00+00:00",
+      "received_at": "2024-12-31T20:57:00+00:00",
+      "raw": "KMKE 312052Z 33009G20KT 10SM SCT017 BKN022 OVC075 03/M02 A2977 RMK AO2 SLP087 60001 T00281017 53020"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T21:52:00+00:00",
+      "received_at": "2024-12-31T21:57:00+00:00",
+      "raw": "KMKE 312152Z 33010KT 10SM BKN022 BKN030 OVC190 02/M02 A2981 RMK AO2 SLP099 T00221022"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T22:52:00+00:00",
+      "received_at": "2024-12-31T22:57:00+00:00",
+      "raw": "KMKE 312252Z 32011G18KT 10SM FEW019 BKN025 OVC110 02/M03 A2984 RMK AO2 SLP110 T00171028"
+    },
+    {
+      "station": "KMKE",
+      "observed_at": "2024-12-31T23:52:00+00:00",
+      "received_at": "2024-12-31T23:58:00+00:00",
+      "raw": "KMKE 312352Z 31008KT 10SM BKN020 OVC110 02/M03 A2986 RMK AO2 SLP119 60001 T00171028 10061 20011 51030"
+    },
+    {
+      "station": "KORD",
+      "observed_at": "2024-12-31T15:51:00+00:00",
+      "received_at": "2024-12-31T15:57:00+00:00",
+      "raw": "KORD 311551Z 04014KT 7SM -RA BKN011 BKN016 OVC022 03/02 A2966 RMK AO2 SLP047 P0005 T00330017"
+    },
+    {
+      "station": "KORD",
+      "observed_at": "2024-12-31T16:51:00+00:00",
+      "received_at": "2024-12-31T16:57:00+00:00",
+      "raw": "KORD 311651Z 02019G25KT 6SM -RA BR BKN011 BKN017 OVC028 04/03 A2966 RMK AO2 SLP048 P0003 T00440028"
+    },
+    {
+      "station": "KORD",
+      "observed_at": "2024-12-31T17:51:00+00:00",
+      "received_at": "2024-12-31T17:56:00+00:00",
+      "raw": "KORD 311751Z 01018KT 7SM -RA BKN012 BKN017 OVC028 04/03 A2967 RMK AO2 SLP051 P0002 60033 T00440028 10050 20022 51013"
+    },
+    {
+      "station": "KORD",
+      "observed_at": "2024-12-31T18:51:00+00:00",
+      "received_at": "2024-12-31T18:57:00+00:00",
+      "raw": "KORD 311851Z 01017KT 10SM -RA BKN012 OVC018 04/02 A2968 RMK AO2 SLP055 P0001 T00390017"
+    },
+    {
+      "station": "KORD",
+      "observed_at": "2024-12-31T19:51:00+00:00",
+      "received_at": "2024-12-31T19:56:00+00:00",
+      "raw": "KORD 311951Z 01015KT 10SM -RA BKN014 BKN020 OVC028 03/02 A2971 RMK AO2 SLP067 P0000 T00330017"
+    },
+    {
+      "station": "KORD",
+      "observed_at": "2024-12-31T20:51:00+00:00",
+      "received_at": "2024-12-31T20:56:00+00:00",
+      "raw": "KORD 312051Z 35013KT 10SM BKN012 OVC018 03/01 A2975 RMK AO2 RAE49 SLP080 P0000 60001 T00280011 53027"
+    },
+    {
+      "station": "KORD",
+      "observed_at": "2024-12-31T21:51:00+00:00",
+      "received_at": "2024-12-31T21:58:00+00:00",
+      "raw": "KORD 312151Z 32011G19KT 10SM -RA BKN014 OVC020 03/01 A2979 RMK AO2 RAB04UPB10E14 SLP094 P0000 T00280011"
+    },
+    {
+      "station": "KORD",
+      "observed_at": "2024-12-31T22:51:00+00:00",
+      "received_at": "2024-12-31T22:57:00+00:00",
+      "raw": "KORD 312251Z 31012KT 10SM BKN013 OVC020 02/00 A2983 RMK AO2 RAE45 SLP108 P0000 T00220000"
+    },
+    {
+      "station": "KORD",
+      "observed_at": "2024-12-31T23:23:00+00:00",
+      "received_at": "2024-12-31T23:27:00+00:00",
+      "raw": "KORD 312323Z 32013G21KT 10SM OVC018 02/M01 A2985 RMK AO2 T00221006"
+    },
+    {
+      "station": "KORD",
+      "observed_at": "2024-12-31T23:51:00+00:00",
+      "received_at": "2024-12-31T23:56:00+00:00",
+      "raw": "KORD 312351Z 32012G19KT 10SM OVC015 02/M01 A2987 RMK AO2 SLP120 60001 T00171011 10044 20017 51039"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T15:54:00+00:00",
+      "received_at": "2024-12-31T15:58:00+00:00",
+      "raw": "KRFD 311554Z 34014KT 6SM -RASN BR OVC005 02/00 A2975 RMK AO2 RAB04 SLP082 P0000 T00170000"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T16:07:00+00:00",
+      "received_at": "2024-12-31T16:12:00+00:00",
+      "raw": "KRFD 311607Z 34014KT 7SM -RA OVC007 02/M01 A2976 RMK AO2 SNE07 CIG 005V009 P0000 T00171006"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T16:48:00+00:00",
+      "received_at": "2024-12-31T16:52:00+00:00",
+      "raw": "KRFD 311648Z 34013KT 6SM -RASN BR OVC009 02/M01 A2977 RMK AO2 SNE07B48 CIG 007V012 P0000"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T16:54:00+00:00",
+      "received_at": "2024-12-31T16:59:00+00:00",
+      "raw": "KRFD 311654Z 34014KT 5SM -RASN BR OVC009 02/M01 A2977 RMK AO2 SNE07B48 CIG 007V012 SLP087 P0000 T00171006"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T17:54:00+00:00",
+      "received_at": "2024-12-31T17:58:00+00:00",
+      "raw": "KRFD 311754Z 35015G27KT 7SM -SN OVC009 02/M01 A2977 RMK AO2 PK WND 35027/1747 RAE52 CIG 007V014 SLP088 P0000 60000 T00171006 10022 20011 51016"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T18:02:00+00:00",
+      "received_at": "2024-12-31T18:07:00+00:00",
+      "raw": "KRFD 311802Z 33014G21KT 7SM -SN OVC011 02/M01 A2977 RMK AO2 P0000 T00171006"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T18:54:00+00:00",
+      "received_at": "2024-12-31T18:59:00+00:00",
+      "raw": "KRFD 311854Z 33012KT 4SM -SN BR OVC011 02/M01 A2978 RMK AO2 SLP091 P0000 T00171006"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T19:34:00+00:00",
+      "received_at": "2024-12-31T19:37:00+00:00",
+      "raw": "KRFD 311934Z 33012G20KT 8SM -RA OVC012 02/M01 A2980 RMK AO2 RAB18SNE34 P0000 T00221006"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T19:54:00+00:00",
+      "received_at": "2024-12-31T19:58:00+00:00",
+      "raw": "KRFD 311954Z 33012G21KT 10SM OVC010 02/M01 A2981 RMK AO2 RAB18E48SNE34 CIG 008V013 SLP100 P0000 T00221006"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T20:47:00+00:00",
+      "received_at": "2024-12-31T20:52:00+00:00",
+      "raw": "KRFD 312047Z 32013G19KT 7SM OVC009 02/00 A2984 RMK AO2 CIG 007V011 T00220000"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T20:54:00+00:00",
+      "received_at": "2024-12-31T20:59:00+00:00",
+      "raw": "KRFD 312054Z 33011G21KT 8SM OVC008 02/M01 A2985 RMK AO2 CIG 007V012 SLP114 60000 T00171006 53025"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T21:19:00+00:00",
+      "received_at": "2024-12-31T21:23:00+00:00",
+      "raw": "KRFD 312119Z 32011G20KT 10SM OVC010 02/M01 A2986 RMK AO2 T00221006"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T21:54:00+00:00",
+      "received_at": "2024-12-31T21:58:00+00:00",
+      "raw": "KRFD 312154Z 32011KT 10SM OVC011 02/M01 A2988 RMK AO2 SLP125 T00221006"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T22:37:00+00:00",
+      "received_at": "2024-12-31T22:41:00+00:00",
+      "raw": "KRFD 312237Z 32012G18KT 10SM OVC016 02/M02 A2990 RMK AO2 T00171017"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T22:54:00+00:00",
+      "received_at": "2024-12-31T23:00:00+00:00",
+      "raw": "KRFD 312254Z 33010KT 10SM OVC020 02/M02 A2991 RMK AO2 SLP135 T00171017"
+    },
+    {
+      "station": "KRFD",
+      "observed_at": "2024-12-31T23:54:00+00:00",
+      "received_at": "2025-01-01T00:00:00+00:00",
+      "raw": "KRFD 312354Z 30007KT 10SM OVC020 02/M02 A2994 RMK AO2 SLP144 60000 T00171017 10022 20017 51029"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T15:54:00+00:00",
+      "received_at": "2024-12-31T15:58:00+00:00",
+      "raw": "KSBN 311554Z 03016G25KT 9SM -RA FEW025 BKN039 OVC050 04/01 A2954 RMK AO2 PK WND 03028/1542 RAB01 SLP008 P0000 T00440006"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T16:54:00+00:00",
+      "received_at": "2024-12-31T16:59:00+00:00",
+      "raw": "KSBN 311654Z 02017G25KT 10SM -RA SCT025 OVC045 05/01 A2954 RMK AO2 PK WND 04026/1622 RAE1559B38 SLP009 P0000 T00500011"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T17:52:00+00:00",
+      "received_at": "2024-12-31T17:58:00+00:00",
+      "raw": "KSBN 311752Z 01015G25KT 5SM -RA BR BKN011 BKN019 OVC029 04/02 A2955 RMK AO2 PK WND 01027/1722 P0003"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T17:54:00+00:00",
+      "received_at": "2024-12-31T17:57:00+00:00",
+      "raw": "KSBN 311754Z 01015G25KT 5SM -RA BR FEW011 BKN015 OVC029 04/02 A2955 RMK AO2 PK WND 01027/1722 SLP011 P0003 60005 T00390017 10067 20039 52005"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T18:54:00+00:00",
+      "received_at": "2024-12-31T18:59:00+00:00",
+      "raw": "KSBN 311854Z 36013KT 4SM -RA BR BKN009 OVC015 02/01 A2958 RMK AO2 PK WND 01027/1833 SLP022 P0004 T00220006"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T19:54:00+00:00",
+      "received_at": "2024-12-31T19:58:00+00:00",
+      "raw": "KSBN 311954Z 35015KT 6SM -RA BR OVC009 03/01 A2962 RMK AO2 SLP034 P0004 T00280011"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T20:54:00+00:00",
+      "received_at": "2024-12-31T20:59:00+00:00",
+      "raw": "KSBN 312054Z 35013KT 6SM -RA BR BKN009 OVC014 02/01 A2966 RMK AO2 UPB36E47 SLP050 P0001 60009 T00220006 53037"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T21:23:00+00:00",
+      "received_at": "2024-12-31T21:28:00+00:00",
+      "raw": "KSBN 312123Z 34009G19KT 2 1/2SM -SN BR BKN008 OVC012 02/00 A2969 RMK AO2 RAE06SNB06 P0002 T00170000"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T21:47:00+00:00",
+      "received_at": "2024-12-31T21:51:00+00:00",
+      "raw": "KSBN 312147Z 34012KT 4SM -RA BR OVC008 02/01 A2971 RMK AO2 RAE06B47SNB06E47 P0003 T00170006"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T21:54:00+00:00",
+      "received_at": "2024-12-31T21:58:00+00:00",
+      "raw": "KSBN 312154Z 34012KT 4SM -RA BR OVC008 02/01 A2971 RMK AO2 RAE06B47SNB06E47 SLP066 P0004 T00220006"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T22:54:00+00:00",
+      "received_at": "2024-12-31T23:00:00+00:00",
+      "raw": "KSBN 312254Z 34013KT 7SM -RA OVC008 02/01 A2975 RMK AO2 UPB02E06 CIG 007V011 SLP080 P0002 T00220006"
+    },
+    {
+      "station": "KSBN",
+      "observed_at": "2024-12-31T23:54:00+00:00",
+      "received_at": "2025-01-01T00:00:00+00:00",
+      "raw": "KSBN 312354Z 34009G19KT 10SM SCT009 BKN029 OVC050 02/01 A2978 RMK AO2 RAE50 SLP090 P0001 60016 T00220006 10039 20017 51024"
+    }
+  ],
+  "guidance": {
+    "run": "2024-12-31T23:00:00+00:00",
+    "published_at": "2024-12-31T23:39:30+00:00",
+    "temperature_c": [
+      1.6666666666666667,
+      1.6666666666666667,
+      0.5555555555555556
+    ]
+  },
+  "discussion": {
+    "office": "LOT",
+    "issued_at": "2024-12-31T19:34:00+00:00",
+    "received_at": "2024-12-31T19:34:36+00:00",
+    "text": "\n.DISCUSSION...- Chance of flurries or a few snow showers tonight into Wednesday morning. - Increasing potential for accumulating snow (probably an inch or two) Thursday afternoon and evening, especially south of I-80. - There's another chance of snow Sunday/Monday, but confidence in this threat is low.\n&&\n.AVIATION...The main aviation weather concerns for the 18Z TAF period include: * Rain showers transitioning to a rain/snow mix this afternoon with associated MVFR vsbys * MVFR cigs into Wednesday with periods of IFR through this afternoon Rain will continue over the Chicagoland sites into this afternoon. As cooler air works in on the backside of this system, we'll see rain transition to snow or a rain/snow mix. RFD has already made the switch with the Chicagoland sites expected to see white mixed in closer to mid-afternoon. MVFR vsbys will remain possible until this evening when the system snow/rain moves away. In its wake, periods of non-impactful flurries or light snow showers will be possible through the remainder of the TAF period. MVFR to IFR cigs hang overhead early this afternoon with the bulk of the IFR found west of the Chicago sites out toward DPA and RFD. While IFR may very well remateria\n&&"
+  }
+}
