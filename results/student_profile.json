@@ -1,0 +1,8 @@
+{
+  "weights_bytes": 2448,
+  "batch": 1,
+  "runs": 500,
+  "scope": "warmed quantized-storage student from assembled observation arrays, weights dequantized once",
+  "median_ms": 0.19619999999999999,
+  "p95_ms": 0.3280399999999999
+}

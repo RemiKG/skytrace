@@ -195,10 +195,12 @@ function drawConditions(row) {
 function detail(row) {
   const risk=$("risk"),afd=$("afd");risk.replaceChildren();afd.replaceChildren();
   $("signal-caption").textContent= mode === "live" ? "Forecast locked "+utc(row.locked_at)+"." : "Reconstructed from the historical archive at "+utc(row.issue)+".";
-  if (finite(row.bust_probability) && row.bust_probability >= 0 && row.bust_probability <= 1 && finite(row.bust_threshold_c)) {
-    const p=element("div",undefined,"risk-line");
-    p.append(element("strong",Math.round(row.bust_probability*100)+"%"),element("span","estimated chance NOAA misses by at least "+temp(row.bust_threshold_c,true)+"."));
-    risk.append(p);
+  const prob=$("probability");
+  prob.hidden=!(finite(row.bust_probability) && row.bust_probability>=0 && row.bust_probability<=1 && finite(row.bust_threshold_c));
+  if (!prob.hidden) {
+    const pct=Math.round(row.bust_probability*100);
+    $("probability-label").replaceChildren(element("strong",pct+"%"),document.createTextNode(" chance NOAA misses by at least "+temp(row.bust_threshold_c,true)));
+    prob.querySelector(".track span").style.width=pct+"%";
   }
   if (finite(row.corrected_c) && finite(row.noaa_c)) {
     const delta=row.corrected_c-row.noaa_c;

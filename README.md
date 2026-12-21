@@ -4,6 +4,8 @@
 
 [Open the forecast explorer](https://remikg.github.io/skytrace/) · [See every airport and season](results/RESULTS.md) · [Download the benchmark and CPU model](https://github.com/RemiKG/skytrace/releases/tag/v1.0.0)
 
+[![Explore a real Chicago forecast before revealing the thermometer](docs/assets/explorer.png)](https://remikg.github.io/skytrace/?mode=replay&airport=KORD&issue=2025-11-15T06%3A00%3A00Z)
+
 ![Forecast errors and calibration on the held-out airports](docs/assets/benchmark.png)
 
 ## What worked
@@ -27,7 +29,7 @@ All values are mean absolute errors in °C. The standalone transformer uses stat
 - A PyTorch transformer reads a target airport and its four nearest development stations at four cutoffs. A station-time token contains weather variables, missingness and the age of the latest eligible report. Masked pretraining reconstructs withheld sensor fields. Separate heads predict temperature quantiles at one, three and six hours.
 - A second model reads published National Blend guidance and attends to up to two passages from the local NWS discussion. It predicts a correction, an interval and the probability of an absolute miss of at least 2°C. Every held-out text input requires a matching public syndication record indexed before decision time. [Model card](MODEL_CARD.md) · [Data sources and clocks](DATA_CARD.md)
 - The benchmark contains **68,544 scheduled airport decisions** across 127 US airports, **205,632 station–horizon rows** and **41,901 distinct selected bulletins**. Training uses 2022–23, development uses 2024, and the geographical holdout uses 2025. The fixed schedule covers four UTC cycles on four dates every month. Archived replays and prospective locks are labeled separately. [Protocol](PROTOCOL.md) · [Forecast-level results](results/predictions.csv.gz)
-- A distilled 8-bit standalone student fits in **2,448 bytes of weights**. At six hours it scored **1.795°C**. On an i7-9750H, warmed batch-one p95 latency was **0.334 ms** from assembled observations. A complete in-process CPU HTTP request with two discussion passages took **85.5 ms p95**. The 90 MB pretrained text encoder is a separate dependency of the multimodal model. [Inference measurements](results/http_profile.json) · [Runnable student, NumPy required](https://github.com/RemiKG/skytrace/releases/download/v1.0.0/student-kit.zip)
+- A distilled 8-bit standalone student fits in **2,448 bytes of weights**. At six hours it scored **1.795°C**. On an i7-9750H, warmed batch-one p95 latency was **0.328 ms** from assembled observations. A complete in-process CPU HTTP request with two discussion passages took **85.5 ms p95**. The 90 MB pretrained text encoder is a separate dependency of the multimodal model. [Inference measurements](results/http_profile.json) · [Runnable student, NumPy required](https://github.com/RemiKG/skytrace/releases/download/v1.0.0/student-kit.zip)
 
 ## Run it
 
