@@ -16,4 +16,7 @@ jobs:
       - run: docker run --rm -v "$PWD/tests:/app/tests:ro" skytrace sh -c 'python -m pip install --user httpx && python -m unittest discover -s tests -p test_http.py && python -m unittest discover -s tests -p test_discussion.py'
       - run: |
           docker run -d --name skytrace -p 8080:8080 skytrace
-          curl --retry 30 --retry-connrefused --retry-delay 2 --fail http://localhost:8080/health
+          trap 'docker logs skytrace' EXIT
+          curl --retry 30 --retry-all-errors --retry-delay 2 --fail http://localhost:8080/health
+          curl --fail -H "Content-Type: application/json" --data-binary @examples/ohare.json http://localhost:8080/v1/forecast > /tmp/forecast.json
+          python -c "import json; r=json.load(open('/tmp/forecast.json')); assert r['station']=='KORD' and len(r['corrected_c'])==3 and all(0<=p<=1 for p in r['bust_probability'])"
